@@ -1,6 +1,9 @@
 InterSystems Dev Cloud Deployment
 ===
 
+> [!WARNING]
+> **Archived — no longer maintained.** The deployment keys have been revoked, so the workflow below no longer works. Dev Cloud now rebuilds and redeploys your app on every push through the Dev Cloud GitHub App. Remove the `deploy` job that calls `intersystems-community/cloud-deployment/.github/workflows/deployment.yml` from your repository's workflows.
+
 Usage
 ==
 
